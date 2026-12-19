@@ -1,0 +1,27 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Django / Local data
+*.sqlite3
+db.sqlite3
+/media/
+/staticfiles/
+
+# Environment & Secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Exclude any local assignment prompt PDFs (keep samples/sample_assessment_report.pdf)
+/*.pdf

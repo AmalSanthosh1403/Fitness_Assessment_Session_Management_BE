@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.env
+media
+staticfiles
+*.sqlite3
+*.pdf
+!samples/sample_assessment_report.pdf

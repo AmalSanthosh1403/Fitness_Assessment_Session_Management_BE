@@ -1,0 +1,39 @@
+[project]
+name = "fitness-assessment-be"
+version = "0.1.0"
+description = "Fitness Assessment & Session Management Backend built with Django REST Framework, PostgreSQL, Celery, and Docker."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "celery[redis]>=5.4,<6.0",
+    "django>=5.1,<5.2",
+    "django-cors-headers>=4.6,<5.0",
+    "django-filter>=24.3,<26.0",
+    "djangorestframework>=3.15,<3.17",
+    "djangorestframework-simplejwt>=5.4,<6.0",
+    "drf-spectacular>=0.28,<1.0",
+    "gunicorn>=23.0,<24.0",
+    "psycopg[binary]>=3.2,<4.0",
+    "python-dotenv>=1.0,<2.0",
+    "redis>=6.1,<8.0",
+    "reportlab>=4.2,<5.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<9.0",
+    "pytest-django>=4.9,<5.0",
+    "ruff>=0.8,<1.0",
+]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["tests.py", "test_*.py", "*_tests.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = ["**/migrations/*.py", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
